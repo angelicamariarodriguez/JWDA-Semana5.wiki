@@ -1,1 +1,13 @@
-Welcome to the JWDA-Semana5 wiki!
+### Pros de Cypress
+
+1. Es una herramienta de instalación straightforward, los pasos son sencillos y claros.
+2. Cuenta con ayuda de la comunidad, como foros y diferentes grupos para encontrar algunas respuestas a problemas freecuentes.
+3. Genera videos después de la ejecución de cada una de las pruebas.
+4. Presenta los resultados de la ejecución de las pruebas, en la terminal, de una manera clara y ordenada.
+
+### Contras de Cypress
+
+1. La localización de los elementos presenta muchos problemas. Cuando los elementos se encuentran en containers no visibles en la pantalla no se pueden localizar con facilidad.
+2. A pesar de contar con librerías como cypress-xpath, esta presenta falencias a la hora de localizar elementos.
+3. No cuenta con funciones claras para encontrar los elementos, como las que tienen otras herramientas como Selenium WebDriver.
+
